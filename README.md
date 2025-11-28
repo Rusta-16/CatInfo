@@ -1,10 +1,6 @@
-# Web Site of Grocery Store
-
-Веб-сайт бакалейного магазина с современным пользовательским интерфейсом
+# CatFacts - Интересные факты о кошках 🐱
 
 ## Описание проекта
-
-# CatFacts - Интересные факты о кошках 🐱
 
 Веб-сайт с увлекательными фактами о кошках. Узнайте больше о наших пушистых друзьях!
 
@@ -90,3 +86,4 @@ CatInfo/
 - **Email:** rustambabaev161@gmail.com
 - **Issues на GitHub:** [Github Issues](https://github.com/Rusta-16/CatInfo /issues)
 - **Другие контакты:** [Telegram](https://t.me/Adrenalin161)
+
